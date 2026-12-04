@@ -345,3 +345,5 @@ a.download-button:active { transform: scale(.98); }
   .not-found img { width: 240px; }
 }
 @media (prefers-reduced-motion: reduce) { .cast-stage img { animation: none; } }
+.legal-page ul { padding-left: 22px; }
+.legal-page li + li { margin-top: 8px; }
