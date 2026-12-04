@@ -30,3 +30,20 @@ export const faq = [
   { group: 'Controls', question: 'Where is the number pad?', answer: 'Tap the 123 button on the remote to open Numpad. Use its close button to return to the remote.' },
   { group: 'Cast', question: 'How do I start casting?', answer: 'Open the Cast tab and follow the instructions. Connect your iPhone or iPad to the same Wi-Fi network as your TV, then tap Start casting.' },
 ];
+
+export const connectScreens = [
+  { file: 'flow-results.webp', caption: 'Select device to connect to', alt: 'TV Mi connection screen with a list of TVs on the network' },
+  { file: 'flow-paircode.webp', caption: 'Confirm the connection on your device', alt: 'TV Mi pairing window with a code field and Submit button' },
+  { file: 'flow-connected.webp', caption: 'Your TV is selected', alt: 'TV Mi connection screen with the first TV selected' },
+];
+
+export const castScreens = [
+  { file: 'phone-cast.webp', caption: 'Connect your iPhone or iPad to the same Wi-Fi network as your TV', alt: 'TV Mi Cast step 1 about the same Wi-Fi network' },
+  { file: 'flow-cast2.webp', caption: 'Tap the Screen Mirroring button', alt: 'TV Mi Cast step 2 showing Control Center' },
+  { file: 'flow-cast3.webp', caption: 'Select your TV or Mac from the list', alt: 'TV Mi Cast step 3 showing the Screen Mirroring list' },
+];
+
+export const notFoundChecks = [
+  'Check your local network permissions.',
+  'Make sure your TV is turned on and connected to the same Wi-Fi network as your phone.',
+];
