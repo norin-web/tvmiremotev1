@@ -158,7 +158,8 @@ a.download-button:active { transform: scale(.98); }
 .contact-copy > p { margin-top: 28px; font-size: 22px; color: var(--muted); }
 .contact-copy .text-link { margin-top: 24px; }
 .contact-email { display: flex; gap: 16px; align-items: center; margin-top: 36px; font-size: 24px; overflow-wrap: anywhere; }
-.contact-art { width: 100%; border-radius: 30px; }
+.contact-art { display: flex; justify-content: center; }
+.contact-art .phone-image { width: 330px; height: auto; border-radius: 46px 46px 28px 28px; }
 .legal-page,.unavailable-page { padding-top: 180px; padding-bottom: 100px; min-height: 650px; }
 .legal-page > div { max-width: 760px; margin-top: 64px; }
 .legal-page h2 { font-size: 25px; margin-top: 36px; margin-bottom: 16px; }
@@ -267,6 +268,7 @@ a.download-button:active { transform: scale(.98); }
   .contact-page { padding-top: 140px; min-height: auto; display: block; padding-bottom: 56px; }
   .contact-copy > p { font-size: 19px; margin-top: 24px; }
   .contact-art { margin-top: 44px; }
+  .contact-art .phone-image { width: 270px; border-radius: 38px 38px 22px 22px; }
   .contact-email { font-size: 19px; margin-top: 32px; }
   .legal-page,.unavailable-page { padding-top: 140px; padding-bottom: 72px; min-height: 600px; }
   .legal-page > div { margin-top: 40px; }
